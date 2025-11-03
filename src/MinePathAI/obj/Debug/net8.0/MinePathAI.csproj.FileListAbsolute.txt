@@ -1,0 +1,14 @@
+C:\Users\General\Desktop\Mining\src\MinePathAI\bin\Debug\net8.0\MinePathAI.exe
+C:\Users\General\Desktop\Mining\src\MinePathAI\bin\Debug\net8.0\MinePathAI.deps.json
+C:\Users\General\Desktop\Mining\src\MinePathAI\bin\Debug\net8.0\MinePathAI.runtimeconfig.json
+C:\Users\General\Desktop\Mining\src\MinePathAI\bin\Debug\net8.0\MinePathAI.dll
+C:\Users\General\Desktop\Mining\src\MinePathAI\bin\Debug\net8.0\MinePathAI.pdb
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.AssemblyInfoInputs.cache
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.AssemblyInfo.cs
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.csproj.CoreCompileInputs.cache
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.dll
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\refint\MinePathAI.dll
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.pdb
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\MinePathAI.genruntimeconfig.cache
+C:\Users\General\Desktop\Mining\src\MinePathAI\obj\Debug\net8.0\ref\MinePathAI.dll
